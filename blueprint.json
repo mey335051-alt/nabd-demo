@@ -3,7 +3,7 @@
   "steps": [
     { "step": "setSiteLanguage", "language": "ar" },
     { "step": "installTheme",
-      "themeData": { "resource": "git:directory", "url": "https://github.com/USERNAME/nabd-demo", "ref": "main", "path": "nabd" },
+      "themeData": { "resource": "git:directory", "url": "https://github.com/mey335051-alt/nabd-demo", "ref": "main" },
       "options": { "activate": true, "targetFolderName": "nabd" } },
     { "step": "runPHP",
       "code": "<?php require '/wordpress/wp-load.php'; update_option('nabd', array('type'=>'news','main'=>'#c4122f')); delete_option('nabd_redirect'); for($i=1;$i<=9;$i++) wp_insert_post(array('post_title'=>'خبر تجريبي '.$i,'post_content'=>'نص تجريبي.','post_status'=>'publish'));" }
